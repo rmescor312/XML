@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE consecionario SYSTEM "consecionario.dtd">
+
+<consecionario>
+    <Modelo Referencia="M556">
+    </Modelo>   
+    <Modelo Referencia="M555">
+        <Descripción>   Cuatro cilindros
+                        112 CV
+                        Consumo medio de 8,5 l/100 km
+                        Precio de 19.950 €
+        </Descripción>
+        <Motor MotoresRelacionados ="M556">1998cc</Motor>
+    </Modelo>
+    <Modelo Referencia="M154">
+    </Modelo>   
+    <Modelo Referencia="M444">
+        <Descripción>   Cuatro cilindros
+                        128 CV
+                        Cambio automatico
+                        Consumo medio de 9,5 l/100 km
+                        Precio de 20.950 €
+        </Descripción>
+         <Motor MotoresRelacionados ="M556">2000cc</Motor>
+    </Modelo>
+
+        
+
+</consecionario>

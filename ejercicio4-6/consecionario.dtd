@@ -1,0 +1,10 @@
+<!ELEMENT consecionario (Modelo*)>
+<!ELEMENT Modelo (Descripción?,Motor?)>
+<!ELEMENT Descripción (#PCDATA)>
+<!ATTLIST Modelo 
+Referencia ID #REQUIRED
+Relacionados IDREFS #IMPLIED
+>
+<!ELEMENT Motor (#PCDATA)>
+<!ATTLIST Motor 
+MotoresRelacionados IDREFS #REQUIRED>

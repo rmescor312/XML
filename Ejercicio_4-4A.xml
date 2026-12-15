@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ies>
+  <nombrecentro>IES Ágora</nombrecentro>
+    <web>http://www.iesagora.juntaextremadura.net</web>
+    <ciclos>
+      <ciclo id="ASIR">
+        <nombre>Administración de Sistemas Informáticos en Red</nombre> 
+        <grado>Superior</grado>
+        <decretotitulo>2009</decretotitulo>
+     </ciclo>
+     <ciclo id="DAM">
+        <nombre>Desarrollo de Aplicaciones Multiplataforma</nombre> 
+        <grado>Superior</grado>
+        <decretotitulo>2010</decretotitulo>
+     </ciclo>
+     <ciclo id="DAW">
+        <nombre>Desarrollo de Aplicaciones Web</nombre> 
+        <grado>Superior</grado>
+        <decretotitulo>2010</decretotitulo>
+     </ciclo>
+     <ciclo id="SMR">
+        <nombre>Sistemas Microinformáticos y Redes</nombre> 
+        <grado>Medio</grado>
+        <decretotitulo>2008</decretotitulo>
+     </ciclo>
+    </ciclos>
+</ies>

@@ -2,3 +2,35 @@
     <peliculas>
         <pelicula>1111</pelicula>
             <titulo>Titanic</titulo>
+            <director>Peter Jackson</director>
+            <genero>Ciencia Ficción</genero>
+            <anio>2000</anio>
+            <duracion>180min</duracion>
+            <idiomasDisponibles>
+                <idioma>Español</idioma>
+                <idioma>Inglés</idioma>
+            </idiomasDisponibles>
+        <pelicula>1211</pelicula>
+            <titulo>Harry Potter y la piedra filosofal</titulo>
+            <director>Chris Columbus</director>
+            <genero>Fantasía</genero>
+            <anio>2001</anio>
+            <duracion>152min</duracion>
+            <idiomasDisponibles>
+                <idioma>Español</idioma>
+                <idioma>Inglés</idioma>
+            </idiomasDisponibles>
+        <pelicula>1311</pelicula>
+            <titulo>LosVengadores</titulo>
+            <director>Joss Whedon</director>
+            <genero>Acción</genero>
+            <anio>2012</anio>
+            <duracion>143min</duracion>
+            <idiomasDisponibles>
+                <idioma>Español</idioma>
+                <idioma>Inglés</idioma>
+    </peliculas>
+</Catalogo>
+
+
+            

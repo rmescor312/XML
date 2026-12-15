@@ -1,0 +1,51 @@
+h1 {
+    color:rgb(218, 92, 30);
+}
+section{
+    background-color: rgb(196, 193, 193);
+    padding: 20px 30px;
+    margin: 5px 0;
+}
+h2{
+    color: rgb(115, 177, 225);
+}
+h3{
+    color: rgb(229, 32, 6);
+}
+p{
+    line-height: 1.5em;
+}
+.important{
+    background-color: rgb(226, 243, 196);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: 15px;
+    color: #333333;
+}
+
+th {
+    background-color: #cccccc;
+    text-align: left;
+    padding: 15px;
+    border: 1px solid #999999;
+    font-size: 15px;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #999999;
+    font-size: 15px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
